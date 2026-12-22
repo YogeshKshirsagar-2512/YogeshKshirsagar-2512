@@ -99,17 +99,6 @@ Keeping developing skills clearly separate from demonstrated project work:
 
 ---
 
-## GitHub Activity
-
-> *Language percentages are intentionally omitted so notebook/HTML repo detection does not misrepresent Python and ML proficiency. Check the native GitHub contribution graph below for verified commit activity.*
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=YogeshKshirsagar-2512&show_icons=true&hide_border=true&bg_color=0B1220&title_color=38BDF8&icon_color=06B6D4&text_color=CBD5E1&rank_icon=github" alt="Yogesh Kshirsagar GitHub Stats" height="150" />
-</p>
-
-*(Note: If the external stats widget rate-limits or fails to load after publishing, remove the `<img>` block and rely on GitHub's native contribution graph directly below this README.)*
-
----
 
 ## Connect With Me
 
